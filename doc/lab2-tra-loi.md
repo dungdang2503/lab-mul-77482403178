@@ -237,3 +237,40 @@ cac lenh cua cong cu EDA.
 |/  
 * 07ccfca Khoi tao repo tu goi phat, sua khai bao cong mul16
 ```
+
+## BANG CHUNG THUC HANH GIT
+
+### Q9 - Lich su Git ca nhan
+```text
+* 95eabfb Thu merge fast-forward
+* 938d29f Hoan thien 18 cau tra loi Lab 2
+* 0a79f9e Them cot ti le phan tram loi
+* 8f7a58f Hoan thien cau tra loi Lab 2
+* 391387b Them script Tcl tong hop log
+* 1a66bfd Hoan thien Makefile: lint, sim, trace
+* be445bf Bo thu muc sim khoi repo
+* c90d6da Lo commit sim
+* ff2205f Them dong ghi chu vao README
+*   97b570b Merge nhanh readme
+|\  
+| * 8884008 Dien ten va MSSV vao README
+|/  
+* 07ccfca Khoi tao repo tu goi phat, sua khai bao cong mul16
+```
+
+### Q9 - Lich su Git An va Binh
+```text
+*   d68a7dc Gop SUB va AND
+|\  
+| * 462c590 Binh: them SUB
+* | f030e7b An: them AND
+|/  
+* efa723e An: khung ALU
+```
+
+### Q12 - Fast-forward
+Da thuc hien git merge lab2-fast-forward.
+Git thong bao Fast-forward.
+Commit thu nghiem: 95eabfb.
+Khac voi merge --no-ff o commit 97b570b,
+fast-forward khong tao merge commit rieng.
