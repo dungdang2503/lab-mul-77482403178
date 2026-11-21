@@ -27,3 +27,32 @@ Voi W = 16, p can 2W = 32 bit.
 
 Neu p chi co 16 bit, ket qua bi cat
 mat 16 bit cao, chi con 0x0001.
+
+## PHAN 5 - TCL
+
+### Q16. Khac nhau giua " " va { }?
+
+puts "W = $w" thay $w bang gia tri cua bien w.
+
+puts {W = $w} in nguyen chu $w.
+
+Dung { } trong if va expr de giu nguyen bieu
+thuc cho den khi lenh xu ly no.
+
+### Q17. Ti le phep nhan sai
+
+Cong thuc:
+Ti le = so phep nhan sai / 206 * 100
+
+run_01.log: TREO, khong co ti le.
+run_02.log: 103/206 = 50.0%
+run_03.log: 88/206 = 42.7%
+run_04.log: 0.0%
+run_05.log: 0.0%
+
+### Q18. Vi sao nen dung Tcl?
+
+Vi Yosys, OpenSTA va OpenROAD su dung Tcl
+de dieu khien cac buoc thiet ke, tong hop
+va phan tich timing.
+
