@@ -44,16 +44,20 @@ if {[llength $files] == 0} {
 }
 
 # TODO 3: In bang ket qua
-puts [format "%-12s %-10s %-8s %s" "File" "Commit" "Ket qua" "Sai"]
+puts [format "%-12s %-10s %-8s %-5s %s" "File" "Commit" "Ket qua" "Sai" "Ti le"]
 
 set tong 0
 
 foreach f $files {
     lassign [doc_log $f] commit ket_qua sai
+        if {[string is integer -strict $sai]} {
+        set ti_le [format "%.1f%%" [expr {100.0 * $sai / 206}]]
+    } else {
+        set ti_le "-"
+    }
 
-    puts [format "%-12s %-10s %-8s %s" \
-        [file tail $f] $commit $ket_qua $sai]
-
+    puts [format "%-12s %-10s %-8s %-5s %s" \
+        [file tail $f] $commit $ket_qua $sai $ti_le]
     # TODO 4: Cong tong phep nhan sai
     if {[string is integer -strict $sai]} {
         set tong [expr {$tong + $sai}]
